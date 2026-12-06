@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
 
-## DATE: 
+## DATE: 1/12/2026
 
 ## AIM:
 ###   To determine & simulate the displacement & velocity analysis for the given slider crank mechanism. 
@@ -17,37 +17,37 @@
 ###   ●	Geometry instruments.
 
 ## PROCEDURE:
-###  Configuration diagram
-###  Assume scale 1:10
-###  1. Draw a horizontal line and locate C 
-###  2. At C, draw CB of length 20 mm inclined at 1200 
-###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
+1. Configuration Diagram
 
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/0e905314-0fc5-4e13-a513-67c95aced702)
+1. Draw a horizontal line.
+2. Mark point *O* on the line. This is the crank centre.
+3. From *O*, draw *OA = 40 mm* at *40°* to the horizontal. This is the crank.
+4. With *A* as centre and radius *AB = 100 mm*, draw an arc to cut the horizontal line at *B*.
+5. Join *AB*. This is the connecting rod.
+6. *B* is the slider.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/590ca17d-5a31-427c-816d-975478542bcd)
+2. Velocity Diagram
 
+1. Mark fixed point *o*.
+2. From *o*, draw *oa = 40 mm* perpendicular to *OA*. This is velocity of A.
+3. From *a*, draw a line perpendicular to *AB*.
+4. From *o*, draw a horizontal line to meet the line from *a* at *b*.
+5. Join *ob*.
 
-## Velocity diagram
-###  Scale: 10 m/s = 100 mm (say) 
-###  1. The fixed point C appears as a stationary point in the velocity diagram 
-###  2. Draw the vector bc of length 100 mm, perpendicular to the crank CB from the configuration diagram 
-###  3. At b, draw a projection line perpendicular to AB from the configuration diagram 
-###  4. Draw a horizontal at c, meeting the projection from b at a. join ca to complete the velocity diagram.
+3. Results
 
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/23ca1772-5a92-4b8b-a8bc-e149da33d297)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/d1412f9a-dcab-4433-a9a5-b5d6d19257b9)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/b703f1f3-def1-4fd9-a9da-6b5c4d57b632)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/188cba1a-fe54-4549-a6e5-3bb6b8d7b120)
+- Velocity of A, *Va = 40 mm/s*
+- Velocity of B, *Vb = 13.72 mm/s*
+- Velocity of B relative to A, *Vba = 38.95 mm/s*
+- Angular velocity of connecting rod, *ω3 = 0.39 rad/s*
 
 ## Output
+<img width="1896" height="892" alt="Screenshot 2026-12-06 165516" src="https://github.com/user-attachments/assets/458bf17f-e18d-44b7-b1d3-919d55744364" />
+<img width="1007" height="420" alt="Screenshot 2026-12-06 165539" src="https://github.com/user-attachments/assets/8cb7d254-6266-490f-a32d-4f3e89c141cb" />
 
 
-### Name:
-### Register Number: 
+### Name:Adhiraj.U
+### Register Number:26009901 
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
